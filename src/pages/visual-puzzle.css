@@ -1,0 +1,116 @@
+.game-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+  color: white;
+}
+
+.target-color {
+  height: 130px;
+  border-radius: 16px;
+  margin: 2rem auto;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.color-card {
+  height: 120px;
+  border-radius: 16px;
+  border: none;
+  transition: transform 0.12s ease;
+}
+
+.color-card:active {
+  transform: scale(0.96);
+}
+
+.timer .bar {
+  height: 8px;
+  background: #333;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background: white;
+}
+
+/* ---------- End Screen ---------- */
+.end-screen {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+
+.end-screen button {
+  margin-top: 1rem;
+  padding: 12px 28px;
+  border-radius: 20px;
+  font-size: 1rem;
+}
+
+/* ---------- Confetti ---------- */
+.confetti {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+header h2 {
+  font-weight: 500;
+}
+
+.target-color {
+  height: 120px;
+  border-radius: 8px;
+  margin: 2rem auto;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.color-card {
+  height: 120px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.color-card:hover {
+  transform: scale(1.03);
+}
+
+.timer {
+  margin-top: 2rem;
+}
+
+.bar {
+  height: 8px;
+  background: #333;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  background: white;
+  transition: width 0.4s linear;
+}
+.time-left {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+.end-game-stats {
+  text-align: center;
+}

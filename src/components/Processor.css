@@ -1,0 +1,398 @@
+.image-processor {
+  background: #111;
+  border-radius: 14px;
+  padding: 2rem 1.5rem 2.5rem 1.5rem;
+  margin: 10px auto;
+  color: #fff;
+  min-height: 700px;
+}
+
+.tabs {
+  display: flex;
+  width: 100%;
+  background: #454545;
+  margin-bottom: 2.5rem;
+  border-radius: 8px;
+  overflow: hidden;
+  border: none;
+  gap: 0;
+  padding: 0.25rem;
+}
+
+.reverse-tabs {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  border: none;
+  /* gap: 0;
+  padding: 0.25rem; */
+}
+.visual-p {
+  border: 2px solid #b0b0b0;
+  color: #b0b0b0;
+  border-radius: 8px;
+  padding: 10px 0;
+}
+
+.tab {
+  flex: 1;
+  padding: 1rem 0;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1.15rem;
+  font-family: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 8px;
+  transition:
+    background 0.2s,
+    color 0.2s;
+  outline: none;
+}
+
+.tab.active {
+  background: #121212;
+}
+
+.upload-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 350px;
+  background: #121212;
+  border: 1.5px dashed #777777;
+  border-radius: 12px;
+  padding: 2.5rem 1rem;
+  margin-bottom: 2rem;
+  width: 48%;
+  height: 500px;
+}
+.hex-tab {
+  display: flex;
+  align-items: baseline;
+}
+.color-info {
+  width: 47%;
+}
+
+.upload-tab input[type="file"] {
+  display: none;
+}
+
+.upload-tab label,
+.upload-tab .select-image-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.upload-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.select-image-btn {
+  background: #181818;
+  color: #fff;
+  border: 1.5px solid #777777;
+  border-radius: 6px;
+  padding: 0.7rem 2.2rem;
+  font-size: 1.1rem;
+  margin-bottom: 0.7rem;
+  margin-top: 0.5rem;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.select-image-btn:hover {
+  background: #fff;
+  color: #181818;
+}
+
+.upload-tab .upload-hint {
+  color: #777777;
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+.uploaded-image {
+  max-width: 100%;
+  max-height: 500px;
+  border-radius: 8px;
+  margin-top: 1.5rem;
+  border: 1px solid #333;
+}
+
+.hex-tab input[type="text"] {
+  width: 100%;
+  max-width: 47%;
+  padding: 13px;
+  background: #121212;
+  border: 1.5px solid #777777;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1.15rem;
+  text-align: left;
+  margin-top: 1.5rem;
+  margin-right: 25px;
+}
+.generator-buttons {
+  display: flex;
+}
+.replace-button {
+  margin-left: 24px;
+  background: #121212;
+  color: #fff;
+  width: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+  margin-top: 1.5rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07);
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.replace-button input[type="file" i] {
+  display: none;
+}
+.generate-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  width: 220px;
+  padding: 0.8rem 1rem;
+  background: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+  margin-top: 1.5rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07);
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.generate-button span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.generate-button span::before {
+  display: inline-block;
+  margin-right: 0.5rem;
+  font-size: 1.1em;
+  vertical-align: middle;
+}
+.generate-button:hover {
+  background: #777777;
+}
+.color-generator-info {
+  color: #777777;
+  display: flex;
+  width: 50%;
+  line-height: 28px;
+}
+
+.upload-results-row {
+  display: flex;
+  gap: 2.5rem;
+  align-items: flex-start;
+}
+
+.results-panel {
+  background: transparent;
+  color: #fff;
+  padding: 0.5rem 0 0 0;
+  min-width: 320px;
+}
+
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+}
+
+.match-percent {
+  color: #b0b0b0;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.color-preview-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.color-preview {
+  width: 47%;
+  height: 140px;
+  border-radius: 8px;
+  border: 1.5px solid #b0b0b0;
+  background: #b7aea4;
+}
+
+.color-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  justify-content: center;
+}
+
+.color-label {
+  font-size: 0.95rem;
+  color: #b0b0b0;
+  margin-right: 0.5rem;
+}
+
+.color-name-row,
+.color-hex-row {
+  display: contents;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.color-name,
+.color-hex {
+  font-size: 24px;
+  font-weight: 500;
+  margin-right: 0.5rem;
+}
+
+.copy-btn {
+  background: none;
+  border: none;
+  color: #b0b0b0;
+  cursor: pointer;
+  font-size: 1.1rem;
+  margin-left: 0.2rem;
+  padding: 0.2rem 0.4rem;
+}
+
+.similar-names {
+  margin-top: 2rem;
+  font-size: 24px;
+}
+
+.similar-label {
+  color: #b0b0b0;
+  margin-bottom: 0.7rem;
+}
+
+.similar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.similar-name {
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.color-shades {
+  margin-top: 1rem;
+}
+
+.shades-label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+
+.shades-list {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.shade-preview {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.shade-preview:hover {
+  transform: scale(1.1);
+}
+.extractor-brush {
+  height: 80px;
+}
+
+@media (max-width: 843px) {
+  .upload-tab {
+    width: 100%;
+    height: 500px;
+  }
+  .results-panel {
+    min-width: 280px;
+  }
+  .color-generator-info {
+    width: unset;
+  }
+  .spotter-header {
+    padding: 10px;
+    text-align: left;
+  }
+  .header-content h1 {
+    font-size: 30px;
+  }
+  .header-content p {
+    font-size: 18px;
+    text-align: left;
+  }
+  .hash {
+    width: 40px;
+    height: 40px;
+  }
+  .tab {
+    padding: 6px 0;
+  }
+  .back {
+    margin: 0 5px;
+    height: 1px;
+  }
+  .match-percent,
+  .color-name,
+  .similar-label,
+  .color-hex {
+    font-size: 20px;
+  }
+  .hex-tab {
+    display: block;
+  }
+  .hex-tab input[type="text"] {
+    max-width: 75%;
+  }
+  .extractor-brush {
+    display: none;
+  }
+  .green-hsquiggly {
+    height: 16px;
+  }
+}
